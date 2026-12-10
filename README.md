@@ -2,6 +2,17 @@
 
 I'm a solo builder. I make small, practical web apps for things I actually need, like voice practice, document cleanup, sales training, and study. I build them with Grok as my coding partner. I plan, it helps me write and test, and I keep iterating until the tool is useful. As I become more familiar with these tools and the best workflows I plan to look more into developing tools for my small business projects and hopefully building an entire set of tools and agents to help me run my day to day projects!
 
+## Grok Bot skills and bot team
+
+Beyond Grok as a coding partner, I run a small team of Grok Bots, each with a set role, and keep the rules we learned as reusable skills.
+
+- **Coding:** a general coder, a review pass before commit, a UI/UX advisor, a ticket router, and a bot designer for new bots.
+- **Business desks:** a land sales desk (inbound front desk, property research, listing creatives, contracts to close) and an eBay desk (photo intake sorting, listings, image creatives, buyer messages).
+- **Game pipelines:** separate art, engine, and asset pipelines for my games.
+- **Specialists:** Orthodox saint coloring pages made as SVG files with Inkscape, plus an X-bookmark scout that builds demos.
+- **Reusable skills:** every new app starts with an append-only `LOG.md` and a plain-language `START_HERE.md`; `AGENTS.md` records the branch, stack, and what's done and next, so a new agent can continue from the files alone.
+- **Standing rules kept as skills:** new bots go through the bot designer; before any login, the bot asks whether to use my local connection or the cloud; regular health checks audit bot routines for wasted tokens and scan recent chats for friction, then propose fixes for me to approve.
+
 ## What I'm building
 
 | Project | What it does | Status |
