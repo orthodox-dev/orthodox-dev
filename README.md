@@ -2,6 +2,25 @@
 
 I'm a solo builder. I make small, practical web apps for things I actually need, like voice practice, document cleanup, sales training, and study. I build them with Grok as my coding partner. I plan, it helps me write and test, and I keep iterating until the tool is useful. As I become more familiar with these tools and the best workflows I plan to look more into developing tools for my small business projects and hopefully building an entire set of tools and agents to help me run my day to day projects!
 
+## Built with Grok
+
+I build iteratively with Grok Build (CLI + editor) and Cursor. I plan in markdown first, then let the agent implement, test, and refine.
+
+**How I plan**
+
+- Every app starts with `START_HERE.md` (the brief for a new session) and an append-only `LOG.md` (the build log).
+- Larger projects add `AGENTS.md` (the rules and handoff state for the agent) and `PLAN.md` (the plan before code).
+- Shared notes cover the whole workspace: `PATHS.md` (where each project lives) and `DECISIONS.md` (an append-only record of decisions).
+
+**How the work moves**
+
+- Develop on `bot-*` branches and keep `main` stable, since the live sites deploy from `main`.
+- Check changes locally, get a review pass, then merge. I decide when anything is pushed.
+
+**Agent routing**
+
+- A primary Grok Bot routes work to specialist bots: `coder-v1` for code, `astro-review` for the review pass before a commit, `ui-taste` for UI advice, and `ticket-router` for tickets.
+
 ## Grok Bot skills and bot team
 
 Beyond Grok as a coding partner, I run a small team of Grok Bots, each with a set role, and keep the rules we learned as reusable skills.
