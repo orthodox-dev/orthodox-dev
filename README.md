@@ -1,10 +1,10 @@
 # Hi, I'm Brian
 
-I'm a solo builder. I make small, practical web apps for things I actually need, like voice practice, document cleanup, sales training, and study. I build them with Grok as my coding partner. I plan, it helps me write and test, and I keep iterating until the tool is useful. As I become more familiar with these tools and the best workflows I plan to look more into developing tools for my small business projects and hopefully building an entire set of tools and agents to help me run my day to day projects!
+I'm a solo builder. Growing up I loved learning to code originally in C++, then through small projects in flash, VBA and Python. I'm now learning to make small, practical web apps for things I actually need with the help of Grok, like a voice trainer, document cleanup, sales training, and study tools. I build them with Grok as my coding partner. I plan, it helps me write and test, and I keep iterating until the tool is useful. As I become more familiar with these tools and the best workflows I plan to look more into developing tools for my small business projects and hopefully building an entire set of tools and agents to help me run my day to day projects!
 
 ## Built with Grok
 
-I build iteratively with Grok Build (CLI + editor) and Cursor. I plan in markdown first, then let the agent implement, test, and refine.
+I build iteratively with Grok Build (CLI + editor) and Cursor now Grok. I plan in markdown first, then let the agent implement, test, and refine.
 
 **How I plan**
 
@@ -14,21 +14,20 @@ I build iteratively with Grok Build (CLI + editor) and Cursor. I plan in markdow
 
 **How the work moves**
 
-- Develop on `bot-*` branches and keep `main` stable, since the live sites deploy from `main`.
+- Develop on `bot-*` branches and keep `main` stable, keeping any live sites deployable from `main`.
 - Check changes locally, get a review pass, then merge. I decide when anything is pushed.
 
 **Agent routing**
 
-- A primary Grok Bot routes work to specialist bots: `coder-v1` for code, `astro-review` for the review pass before a commit, `ui-taste` for UI advice, and `ticket-router` for tickets.
+- A primary Grok Bot routes work to specialist bots: for code  for the review pass before a commit, for UI advice, and for tickets.
 
 ## Grok Bot skills and bot team
 
 Beyond Grok as a coding partner, I run a small team of Grok Bots, each with a set role, and keep the rules we learned as reusable skills.
 
 - **Coding:** a general coder, a review pass before commit, a UI/UX advisor, a ticket router, and a bot designer for new bots.
-- **Business desks:** a land sales desk (inbound front desk, property research, listing creatives, contracts to close) and an eBay desk (photo intake sorting, listings, image creatives, buyer messages).
+- **Business desks:** a sales desk (inbound front desk, research, listings, contracts to close) and an eBay desk (photo intake sorting, listings, image creatives, buyer messages).
 - **Game pipelines:** separate art, engine, and asset pipelines for my games.
-- **Specialists:** Orthodox saint coloring pages made as SVG files with Inkscape, plus an X-bookmark scout that builds demos.
 - **Reusable skills:** every new app starts with an append-only `LOG.md` and a plain-language `START_HERE.md`; `AGENTS.md` records the branch, stack, and what's done and next, so a new agent can continue from the files alone.
 - **Standing rules kept as skills:** new bots go through the bot designer; before any login, the bot asks whether to use my local connection or the cloud; regular health checks audit bot routines for wasted tokens and scan recent chats for friction, then propose fixes for me to approve.
 
