@@ -7,9 +7,11 @@ I'm a solo builder. I make small, practical web apps for things I actually need,
 | Project | What it does | Status |
 |---|---|---|
 | **[Cantara](https://lemonchiffon-chamois-754344.hostingersite.com/)** | A browser-based vocal studio: find your range, practice patterns, and sing along to sheet music. Audio stays on your device. | Live |
-| **Freedom First** | A sales-call trainer. You practice a closing script against simulated prospects with different personalities, get judged beat by beat, and see a score at hang-up. Uses voice in and voice out. | Working locally, not public yet |
+| **[PointWise](https://github.com/orthodox-dev/PointWise)** | A local Melaleuca point catalog and cart built from the June 2026 price list. | Source public |
+| **Liturgy Learn** | An annotated reader of the Coptic Orthodox Liturgy of Saint Basil. | In development |
 | **PDF Studio** | A local PDF toolkit: PDF to Word, page extraction, and tables to Excel. It runs in the browser on your own machine. | Working locally |
-| **Step by Step** | A flashcard and study site with Bible study cards, team games, a Jeopardy mode, language packs, and a drawing mode. | In active development |
+| **[Step by Step](https://github.com/orthodox-dev/Flashcards)** | A flashcard and study site with Bible study cards, team games, a Jeopardy mode, language packs, and a drawing mode. | In active development |
+| **Freedom First** | A sales-call trainer. You practice a closing script against simulated prospects with different personalities, get judged beat by beat, and see a score at hang-up. Uses voice in and voice out. | Working locally, not public yet |
 
 ## How I work
 
